@@ -1,1 +1,63 @@
 
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f8f1;
+    color: #203b29;
+}
+
+header {
+    background: #14532d;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+.hero {
+    background: linear-gradient(135deg, #14532d, #4caf50);
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+button {
+    background: #facc15;
+    color: #14532d;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 8px;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.features {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.feature {
+    background: white;
+    padding: 25px;
+    margin: 15px auto;
+    max-width: 500px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px #00000012;
+}
+
+footer {
+    background: #14532d;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
